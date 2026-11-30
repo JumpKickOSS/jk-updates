@@ -17498,13 +17498,13 @@
       "product": "Temurin",
       "flavour": "AdoptOpenJDK HotSpot",
       "jdk_version_major": 8,
-      "jdk_version": "1.8.0_512",
+      "jdk_version": "1.8.0_514",
       "suggested_sdk_name": "temurin-1.8",
       "shared_index_aliases": [
-        "temurin-1.8.0_512",
+        "temurin-1.8.0_514",
         "temurin-8",
         "temurin-1.8",
-        "1.8.0_512",
+        "1.8.0_514",
         "8",
         "1.8"
       ],
@@ -17512,17 +17512,17 @@
         {
           "os": "windows",
           "arch": "x86_64",
-          "version": "1.8.0_512",
-          "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u512-b09/OpenJDK8U-jdk_x64_windows_hotspot_8u512b09.zip",
+          "version": "1.8.0_514",
+          "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jdk_x64_windows_hotspot_8u514b01.zip",
           "package_type": "zip",
-          "unpack_prefix_filter": "jdk8u512-b09",
-          "package_root_prefix": "jdk8u512-b09",
+          "unpack_prefix_filter": "jdk8u514-b01",
+          "package_root_prefix": "jdk8u514-b01",
           "package_to_java_home_prefix": "",
-          "archive_file_name": "OpenJDK8U-jdk_x64_windows_hotspot_8u512b09.zip",
-          "install_folder_name": "temurin-1.8.0_512",
-          "archive_size": 106490535,
-          "unpacked_size": 199765423,
-          "sha256": "20f248ddd600f900cd9b235d50d54cdb27e7b750f140d381176a7612c53663cd"
+          "archive_file_name": "OpenJDK8U-jdk_x64_windows_hotspot_8u514b01.zip",
+          "install_folder_name": "temurin-1.8.0_514",
+          "archive_size": 106534452,
+          "unpacked_size": 199867969,
+          "sha256": "c26f8d03fdebd096851fd1affedf1bffea065073931caa898ea4af64d06e8a47"
         }
       ]
     },
