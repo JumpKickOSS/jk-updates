@@ -1,5 +1,5 @@
 {
-  "published": "2026-12-01T05:51:31Z",
+  "published": "2026-12-03T02:29:58Z",
   "jk": {
     "stable": {
       "version": "0.60.0",
@@ -18,9 +18,9 @@
       "sha256": "a3b40896abe9d9f8ce71084f87e0093e7a53106af5d834fe777136aea1f44d55"
     },
     "jdks": {
-      "version": "1807690b649a",
+      "version": "87ddf82e2a66",
       "file": "jdks.json",
-      "sha256": "1807690b649a0689ea747f94490c3b857d2de75ccbbb5af8fa277ceab8f80fd1"
+      "sha256": "87ddf82e2a669a868bba517c9a312ada27f0d6539ec4b83737d92de52604f8b8"
     },
     "templates": {
       "version": "465a1e162bfce6abe9d46f2efa62928f371787c4"
