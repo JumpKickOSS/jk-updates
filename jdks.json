@@ -7839,17 +7839,17 @@
         {
           "os": "linux",
           "arch": "aarch64",
-          "version": "11.0.33.1+29+1",
+          "version": "11.0.33.1.29+1",
           "url": "https://github.com/dragonwell-project/dragonwell11/releases/download/dragonwell-standard-11.0.33.1.29%2B1_jdk-11.0.33.1-ga/Alibaba_Dragonwell_Standard_11.0.33.1.29.1_aarch64_linux.tar.gz",
           "package_type": "targz",
-          "unpack_prefix_filter": "dragonwell-11.0.33.1+29+1-GA",
-          "package_root_prefix": "dragonwell-11.0.33.1+29+1-GA",
+          "unpack_prefix_filter": "dragonwell-11.0.33.1.29+1-GA",
+          "package_root_prefix": "dragonwell-11.0.33.1.29+1-GA",
           "package_to_java_home_prefix": "",
           "archive_file_name": "Alibaba_Dragonwell_Standard_11.0.33.1.29.1_aarch64_linux.tar.gz",
           "install_folder_name": "dragonwell-11.0.33.1",
-          "archive_size": 193364512,
-          "unpacked_size": 323493378,
-          "sha256": "9c8b91cfcab50433d7c6dbb93bd43c070a80740e6cb92b7395e3ece18b73ee86",
+          "archive_size": 193363345,
+          "unpacked_size": 323494002,
+          "sha256": "43962e8216ffa1bc259079d27af8f0cecf0c0514e1c0983c2f611cf8ae62e874",
           "filter": {
             "type": "supports_arch",
             "arch": "aarch64"
@@ -7981,17 +7981,17 @@
         {
           "os": "linux",
           "arch": "aarch64",
-          "version": "11.0.33.1+30+1",
+          "version": "11.0.33.1.30+1",
           "url": "https://github.com/dragonwell-project/dragonwell11/releases/download/dragonwell-extended-11.0.33.1.30%2B1_jdk-11.0.33.1-ga/Alibaba_Dragonwell_Extended_11.0.33.1.30.1_aarch64_linux.tar.gz",
           "package_type": "targz",
-          "unpack_prefix_filter": "dragonwell-11.0.33.1+30+1-GA",
-          "package_root_prefix": "dragonwell-11.0.33.1+30+1-GA",
+          "unpack_prefix_filter": "dragonwell-11.0.33.1.30+1-GA",
+          "package_root_prefix": "dragonwell-11.0.33.1.30+1-GA",
           "package_to_java_home_prefix": "",
           "archive_file_name": "Alibaba_Dragonwell_Extended_11.0.33.1.30.1_aarch64_linux.tar.gz",
           "install_folder_name": "dragonwell-ex-11.0.33.1",
-          "archive_size": 197371966,
-          "unpacked_size": 331782098,
-          "sha256": "b4974accb3383fe5c38ddfe649f36df71fda77da5b17168f383e166780d610ea",
+          "archive_size": 197369562,
+          "unpacked_size": 331782661,
+          "sha256": "3ee6525a1c38a6565ef20ea2692b2656e2c92ab64a3b185bec2a77d6dba304c6",
           "filter": {
             "type": "supports_arch",
             "arch": "aarch64"
@@ -19049,17 +19049,17 @@
         {
           "os": "linux",
           "arch": "x86_64",
-          "version": "11.0.33.1+29+1",
+          "version": "11.0.33.1.29+1",
           "url": "https://github.com/dragonwell-project/dragonwell11/releases/download/dragonwell-standard-11.0.33.1.29%2B1_jdk-11.0.33.1-ga/Alibaba_Dragonwell_Standard_11.0.33.1.29.1_x64_linux.tar.gz",
           "package_type": "targz",
-          "unpack_prefix_filter": "dragonwell-11.0.33.1+29+1-GA",
-          "package_root_prefix": "dragonwell-11.0.33.1+29+1-GA",
+          "unpack_prefix_filter": "dragonwell-11.0.33.1.29+1-GA",
+          "package_root_prefix": "dragonwell-11.0.33.1.29+1-GA",
           "package_to_java_home_prefix": "",
           "archive_file_name": "Alibaba_Dragonwell_Standard_11.0.33.1.29.1_x64_linux.tar.gz",
           "install_folder_name": "dragonwell-11.0.33.1",
-          "archive_size": 195846341,
-          "unpacked_size": 325905594,
-          "sha256": "85b7e3fe3cbd09f20162d9676e7c62849832cdec92fcb9204ee53528fc759f8d"
+          "archive_size": 195850359,
+          "unpacked_size": 325907596,
+          "sha256": "b2c4cee901a0c0e27baf0b64617feee27c735a1953675321b7d4ecd1c7daf628"
         }
       ]
     },
@@ -19080,17 +19080,17 @@
         {
           "os": "windows",
           "arch": "x86_64",
-          "version": "11.0.33.1+29+1",
+          "version": "11.0.33.1.29+1",
           "url": "https://github.com/dragonwell-project/dragonwell11/releases/download/dragonwell-standard-11.0.33.1.29%2B1_jdk-11.0.33.1-ga/Alibaba_Dragonwell_Standard_11.0.33.1.29.1_x64_windows.zip",
           "package_type": "zip",
-          "unpack_prefix_filter": "dragonwell-11.0.33.1+29+1-GA",
-          "package_root_prefix": "dragonwell-11.0.33.1+29+1-GA",
+          "unpack_prefix_filter": "dragonwell-11.0.33.1.29+1-GA",
+          "package_root_prefix": "dragonwell-11.0.33.1.29+1-GA",
           "package_to_java_home_prefix": "",
           "archive_file_name": "Alibaba_Dragonwell_Standard_11.0.33.1.29.1_x64_windows.zip",
           "install_folder_name": "dragonwell-11.0.33.1",
-          "archive_size": 192001467,
-          "unpacked_size": 307900369,
-          "sha256": "f6d028b6f3f66bcfa511dc8d0b1d37ce8e70b2b2f92418296389a94e38eba2f7"
+          "archive_size": 192001773,
+          "unpacked_size": 307900592,
+          "sha256": "ebec8827a2f2032d524b8322dfcd8a01d6f7df00fddfb0b7e73f7cce280a96e5"
         }
       ]
     },
@@ -19301,17 +19301,17 @@
         {
           "os": "linux",
           "arch": "x86_64",
-          "version": "11.0.33.1+30+1",
+          "version": "11.0.33.1.30+1",
           "url": "https://github.com/dragonwell-project/dragonwell11/releases/download/dragonwell-extended-11.0.33.1.30%2B1_jdk-11.0.33.1-ga/Alibaba_Dragonwell_Extended_11.0.33.1.30.1_x64_linux.tar.gz",
           "package_type": "targz",
-          "unpack_prefix_filter": "dragonwell-11.0.33.1+30+1-GA",
-          "package_root_prefix": "dragonwell-11.0.33.1+30+1-GA",
+          "unpack_prefix_filter": "dragonwell-11.0.33.1.30+1-GA",
+          "package_root_prefix": "dragonwell-11.0.33.1.30+1-GA",
           "package_to_java_home_prefix": "",
           "archive_file_name": "Alibaba_Dragonwell_Extended_11.0.33.1.30.1_x64_linux.tar.gz",
           "install_folder_name": "dragonwell-ex-11.0.33.1",
-          "archive_size": 199409423,
-          "unpacked_size": 332738650,
-          "sha256": "59ac586f51fa68edfbe9fad34a9622a9355b50d1ff065d24679bccd06ffff0d9"
+          "archive_size": 199410092,
+          "unpacked_size": 332738979,
+          "sha256": "22d7b42002c0d4f8ece770c45d06fb902a3bf822d5f0ffb2356d7141c30c2b67"
         }
       ]
     },
@@ -19332,17 +19332,17 @@
         {
           "os": "windows",
           "arch": "x86_64",
-          "version": "11.0.33.1+30+1",
+          "version": "11.0.33.1.30+1",
           "url": "https://github.com/dragonwell-project/dragonwell11/releases/download/dragonwell-extended-11.0.33.1.30%2B1_jdk-11.0.33.1-ga/Alibaba_Dragonwell_Extended_11.0.33.1.30.1_x64_windows.zip",
           "package_type": "zip",
-          "unpack_prefix_filter": "dragonwell-11.0.33.1+30+1-GA",
-          "package_root_prefix": "dragonwell-11.0.33.1+30+1-GA",
+          "unpack_prefix_filter": "dragonwell-11.0.33.1.30+1-GA",
+          "package_root_prefix": "dragonwell-11.0.33.1.30+1-GA",
           "package_to_java_home_prefix": "",
           "archive_file_name": "Alibaba_Dragonwell_Extended_11.0.33.1.30.1_x64_windows.zip",
           "install_folder_name": "dragonwell-ex-11.0.33.1",
-          "archive_size": 194296198,
-          "unpacked_size": 312140003,
-          "sha256": "441744c41f3bceb7ec79a8b0da91b5a6960e026ba8889e439904f43fb57cf18f"
+          "archive_size": 194300188,
+          "unpacked_size": 312140943,
+          "sha256": "0769fb724237ab179e5b8049f0858a6b00fe3ae9a02fac9d46abdca7e94098a7"
         }
       ]
     },
