@@ -845,29 +845,29 @@
       "product": "OpenJDK Early-Access",
       "preview": true,
       "jdk_version_major": 28,
-      "jdk_version": "28-ea+27-2330",
+      "jdk_version": "28-ea+28-2339",
       "suggested_sdk_name": "openjdk-ea-28",
       "shared_index_aliases": [
-        "openjdk-ea-28-ea+27-2330",
+        "openjdk-ea-28-ea+28-2339",
         "openjdk-ea-28",
-        "28-ea+27-2330",
+        "28-ea+28-2339",
         "28"
       ],
       "packages": [
         {
           "os": "linux",
           "arch": "aarch64",
-          "version": "28-ea+27-2330",
-          "url": "https://download.java.net/java/early_access/jdk28/27/GPL/openjdk-28-ea+27_linux-aarch64_bin.tar.gz",
+          "version": "28-ea+28-2339",
+          "url": "https://download.java.net/java/early_access/jdk28/28/GPL/openjdk-28-ea+28_linux-aarch64_bin.tar.gz",
           "package_type": "targz",
           "unpack_prefix_filter": "jdk-28",
           "package_root_prefix": "jdk-28",
           "package_to_java_home_prefix": "",
-          "archive_file_name": "openjdk-28-ea+27_linux-aarch64_bin.tar.gz",
-          "install_folder_name": "openjdk-ea-28-ea+27-2330",
-          "archive_size": 241909357,
-          "unpacked_size": 477598165,
-          "sha256": "62a878d0bebddab0c58ccc1f37971b39668e628651ca39b62b844655ff450eb2",
+          "archive_file_name": "openjdk-28-ea+28_linux-aarch64_bin.tar.gz",
+          "install_folder_name": "openjdk-ea-28-ea+28-2339",
+          "archive_size": 241924977,
+          "unpacked_size": 477732520,
+          "sha256": "ac20666c381e279e96f533339329624d7b342dd8ff78c3c8222a3572bb6982bc",
           "filter": {
             "type": "supports_arch",
             "arch": "aarch64"
@@ -880,29 +880,29 @@
       "product": "OpenJDK Early-Access",
       "preview": true,
       "jdk_version_major": 28,
-      "jdk_version": "28-ea+27-2330",
+      "jdk_version": "28-ea+28-2339",
       "suggested_sdk_name": "openjdk-ea-28",
       "shared_index_aliases": [
-        "openjdk-ea-28-ea+27-2330",
+        "openjdk-ea-28-ea+28-2339",
         "openjdk-ea-28",
-        "28-ea+27-2330",
+        "28-ea+28-2339",
         "28"
       ],
       "packages": [
         {
           "os": "macOS",
           "arch": "aarch64",
-          "version": "28-ea+27-2330",
-          "url": "https://download.java.net/java/early_access/jdk28/27/GPL/openjdk-28-ea+27_macos-aarch64_bin.tar.gz",
+          "version": "28-ea+28-2339",
+          "url": "https://download.java.net/java/early_access/jdk28/28/GPL/openjdk-28-ea+28_macos-aarch64_bin.tar.gz",
           "package_type": "targz",
           "unpack_prefix_filter": "./jdk-28.jdk/Contents/Home",
           "package_root_prefix": "./jdk-28.jdk",
           "package_to_java_home_prefix": "Contents/Home",
-          "archive_file_name": "openjdk-28-ea+27_macos-aarch64_bin.tar.gz",
-          "install_folder_name": "openjdk-ea-28-ea+27-2330",
-          "archive_size": 236545787,
-          "unpacked_size": 466388177,
-          "sha256": "3374996ff9bf1d239b806e4c4ffd7a1b6806b1aeaeb5428b556d5691911a5bc1",
+          "archive_file_name": "openjdk-28-ea+28_macos-aarch64_bin.tar.gz",
+          "install_folder_name": "openjdk-ea-28-ea+28-2339",
+          "archive_size": 236566300,
+          "unpacked_size": 466488645,
+          "sha256": "fe9ff7929aba8bfd5df7d90ef8c15fb685dd2f119de25d5c991182cfc81b9b1e",
           "filter": {
             "type": "supports_arch",
             "arch": "aarch64"
@@ -10849,29 +10849,29 @@
       "product": "OpenJDK Early-Access",
       "preview": true,
       "jdk_version_major": 28,
-      "jdk_version": "28-ea+27-2330",
+      "jdk_version": "28-ea+28-2339",
       "suggested_sdk_name": "openjdk-ea-28",
       "shared_index_aliases": [
-        "openjdk-ea-28-ea+27-2330",
+        "openjdk-ea-28-ea+28-2339",
         "openjdk-ea-28",
-        "28-ea+27-2330",
+        "28-ea+28-2339",
         "28"
       ],
       "packages": [
         {
           "os": "linux",
           "arch": "x86_64",
-          "version": "28-ea+27-2330",
-          "url": "https://download.java.net/java/early_access/jdk28/27/GPL/openjdk-28-ea+27_linux-x64_bin.tar.gz",
+          "version": "28-ea+28-2339",
+          "url": "https://download.java.net/java/early_access/jdk28/28/GPL/openjdk-28-ea+28_linux-x64_bin.tar.gz",
           "package_type": "targz",
           "unpack_prefix_filter": "jdk-28",
           "package_root_prefix": "jdk-28",
           "package_to_java_home_prefix": "",
-          "archive_file_name": "openjdk-28-ea+27_linux-x64_bin.tar.gz",
-          "install_folder_name": "openjdk-ea-28-ea+27-2330",
-          "archive_size": 244013671,
-          "unpacked_size": 477340158,
-          "sha256": "f3b49503e055cc9607ea0204ddf822a0f83a3c552b253c0bb2250d42239217c3"
+          "archive_file_name": "openjdk-28-ea+28_linux-x64_bin.tar.gz",
+          "install_folder_name": "openjdk-ea-28-ea+28-2339",
+          "archive_size": 244032667,
+          "unpacked_size": 477436346,
+          "sha256": "f5a9ad11616217b0a5da48437b330a613c7cae7b263365fc48ae068feedd7133"
         }
       ]
     },
@@ -10880,29 +10880,29 @@
       "product": "OpenJDK Early-Access",
       "preview": true,
       "jdk_version_major": 28,
-      "jdk_version": "28-ea+27-2330",
+      "jdk_version": "28-ea+28-2339",
       "suggested_sdk_name": "openjdk-ea-28",
       "shared_index_aliases": [
-        "openjdk-ea-28-ea+27-2330",
+        "openjdk-ea-28-ea+28-2339",
         "openjdk-ea-28",
-        "28-ea+27-2330",
+        "28-ea+28-2339",
         "28"
       ],
       "packages": [
         {
           "os": "windows",
           "arch": "x86_64",
-          "version": "28-ea+27-2330",
-          "url": "https://download.java.net/java/early_access/jdk28/27/GPL/openjdk-28-ea+27_windows-x64_bin.zip",
+          "version": "28-ea+28-2339",
+          "url": "https://download.java.net/java/early_access/jdk28/28/GPL/openjdk-28-ea+28_windows-x64_bin.zip",
           "package_type": "zip",
           "unpack_prefix_filter": "jdk-28",
           "package_root_prefix": "jdk-28",
           "package_to_java_home_prefix": "",
-          "archive_file_name": "openjdk-28-ea+27_windows-x64_bin.zip",
-          "install_folder_name": "openjdk-ea-28-ea+27-2330",
-          "archive_size": 243782233,
-          "unpacked_size": 468341510,
-          "sha256": "2005a92b1366dcccd9eca11a37a00b620aca60f64e52bb3a97421ed145829109"
+          "archive_file_name": "openjdk-28-ea+28_windows-x64_bin.zip",
+          "install_folder_name": "openjdk-ea-28-ea+28-2339",
+          "archive_size": 243801079,
+          "unpacked_size": 468343802,
+          "sha256": "7d7bac0f72727ded09039184d3947c6300d7f8a3cc2b03341d53cd91e9ca6700"
         }
       ]
     },
